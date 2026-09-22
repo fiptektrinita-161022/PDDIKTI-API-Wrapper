@@ -516,8 +516,13 @@ docker compose up -d
 ```
 
 Prebuilt images are published to GHCR on every `v*` tag
-(`ghcr.io/pandamoon21/pddiktiaw`, linux/amd64 + linux/arm64)
+(`ghcr.io/pandamoon21/pddikti-api-wrapper`, linux/amd64 + linux/arm64)
 by `.github/workflows/docker.yml`.
+
+```bash
+docker pull ghcr.io/pandamoon21/pddikti-api-wrapper:1.1.0
+docker run -p 8000:8000 ghcr.io/pandamoon21/pddikti-api-wrapper:1.1.0
+```
 
 ---
 
