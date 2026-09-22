@@ -1,0 +1,27 @@
+# pddiktiaw — Docker Compose
+# Usage:
+#   docker compose up -d
+#
+# No configuration needed: there is no API key and no account. Set
+# PDDIKTIAW_TRANSPORT only if the upstream starts challenging (see README).
+services:
+  pddiktiaw:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      PDDIKTIAW_TRANSPORT: ${PDDIKTIAW_TRANSPORT:-httpx}
+      PDDIKTIAW_CACHE_BACKEND: ${PDDIKTIAW_CACHE_BACKEND:-memory}
+      PDDIKTIAW_CACHE_DB_URL: ${PDDIKTIAW_CACHE_DB_URL:-}
+    volumes:
+      - pddiktiaw_data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health', timeout=6).status==200 else 1)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  pddiktiaw_data:

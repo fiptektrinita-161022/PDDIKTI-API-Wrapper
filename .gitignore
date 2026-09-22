@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# cache files (sqlite cache backend writes these)
+*.db
+pddiktiaw_cache.db
+
+# env
+.env
+
+# pytest
+.pytest_cache/
+
+# tooling scratch (oh-my-claudecode state, linters, editor caches)
+.omc/
+.ruff_cache/
+.remember/
+
+# probe output from scripts/transport_bench.py is printed, not written
