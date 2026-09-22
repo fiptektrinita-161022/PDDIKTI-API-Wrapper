@@ -74,16 +74,25 @@ Point any agent (or your future self) at `CLAUDE.md` first.
 
 ## 🚀 Quickstart
 
-**Option 1 — from source:**
+**Option 1 — pip:**
 
 ```bash
-git clone <your-repo-url> pddiktiaw && cd pddiktiaw
+pip install pddiktiaw
+pddiktiaw                            # serves http://0.0.0.0:8000 (Swagger at /docs)
+pddiktiaw self                       # offline self-check
+pddiktiaw pt "universitas"           # one-shot JSON commands (see below)
+```
+
+**Option 2 — from source:**
+
+```bash
+git clone https://github.com/pandamoon21/PDDIKTI-API-Wrapper && cd PDDIKTI-API-Wrapper
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 uvicorn pddiktiaw:app --port 8000
 ```
 
-**Option 2 — CLI / module:**
+**Option 3 — CLI / module (no install):**
 
 ```bash
 python3 pddiktiaw.py serve          # same server (honours $PORT)
