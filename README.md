@@ -2,6 +2,8 @@
 
 [![PyPI](https://img.shields.io/pypi/v/pddiktiaw)](https://pypi.org/project/pddiktiaw/)
 [![PyPI Downloads](https://static.pepy.tech/badge/pddiktiaw)](https://pepy.tech/projects/pddiktiaw)
+![GitHub Repo stars](https://img.shields.io/github/stars/pandamoon21/PDDIKTI-API-Wrapper?style=social)
+![GitHub forks](https://img.shields.io/github/forks/pandamoon21/PDDIKTI-API-Wrapper?style=social)
 [![Python Version](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
