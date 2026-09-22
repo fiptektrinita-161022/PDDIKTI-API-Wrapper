@@ -192,7 +192,13 @@ Deliberately **not** fixed, with the reasoning, so nobody "fixes" them twice:
 Docker (`Dockerfile` + `docker-compose.yml`, non-root uid 10001, healthcheck on
 `/api/v1/health`), Fly.io (`fly.toml`, `sin` region), Vercel (`vercel.json` +
 `api/index.py`; cold starts, per-instance cache), GHCR image built by
-`.github/workflows/docker.yml` on `v*` tags or manual dispatch.
+`.github/workflows/docker.yml`.
+
+**CI is tag-only.** That workflow triggers on `v*` tags and manual dispatch —
+there is no `on: push` for branches and no `on: pull_request`, so committing to
+`main` starts nothing. Pushing a `v*` tag *is* the publish step, and moving a tag
+flips its Release back to draft. Read [`.github/CI-NOTES.md`](.github/CI-NOTES.md)
+before adding any workflow.
 
 ## Boundaries
 

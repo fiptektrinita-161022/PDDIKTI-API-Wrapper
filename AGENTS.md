@@ -133,6 +133,10 @@ Measured, pinned in tests. Code that looks wrong against this list is not wrong.
   committing. Both are offline and fast.
 - **Keep tests offline.** `tests/` must never hit the network. Live checks go in
   `scripts/`.
+- **CI does not run on commits.** `.github/workflows/docker.yml` fires only on a
+  `v*` tag or manual dispatch — pushing to `main` starts nothing. Don't push a
+  `v*` tag unless you mean to publish a container image. See
+  [`.github/CI-NOTES.md`](.github/CI-NOTES.md).
 - **Single-file rule** — new endpoints go in `pddiktiaw.py` unless there's a real
   reason to split. Avoid adding dependencies; `fastapi` + `httpx` + stdlib cover
   99% of needs. Optional transports / DB drivers stay optional.

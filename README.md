@@ -524,6 +524,9 @@ docker pull ghcr.io/pandamoon21/pddikti-api-wrapper:1.1.0
 docker run -p 8000:8000 ghcr.io/pandamoon21/pddikti-api-wrapper:1.1.0
 ```
 
+> **CI only runs on tags.** Normal commits and PRs start nothing — see
+> [`.github/CI-NOTES.md`](./.github/CI-NOTES.md).
+
 ---
 
 ## 🧪 Tests
