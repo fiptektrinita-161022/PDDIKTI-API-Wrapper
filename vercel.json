@@ -1,1 +1,9 @@
 
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "main.py": {
+      "runtime": "@vercel/python@3.12"
+    }
+  }
+}
