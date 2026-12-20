@@ -10,14 +10,16 @@ readme = "README.md"
 requires-python = ">=3.12"
 license = { text = "MIT" }
 authors = [{ name = "pandamoon21" }]
-keywords = ["pddikti", "dikti", "kemendiktisaintek", "indonesia", "education", "campus", "university", "mahasiswa", "dosen", "api", "wrapper", "fastapi", "httpx"]
+keywords = [
+    "pddikti", "dikti", "kemendiktisaintek", "indonesia", "education",
+    "campus", "university", "mahasiswa", "dosen", "api", "wrapper",
+    "fastapi", "httpx"
+]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Topic :: Internet :: WWW/HTTP",
@@ -29,7 +31,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-# Extra transports — not needed for the default httpx path.
+# Extra transports — tidak diperlukan untuk jalur default httpx.
 transports = ["curl_cffi>=0.16", "wreq>=0.12"]
 mysql = ["pymysql>=1.1"]
 postgres = ["psycopg[binary]>=3.1"]
