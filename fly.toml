@@ -5,7 +5,7 @@ primary_region = "sin"
 
 [env]
   PORT = "8000"
-  PDDIKTIAW_TRANSPORT = "httpx"
+  PDDIKTIAW_TRANSPORT = "curl_cffi"
   PDDIKTIAW_CACHE_BACKEND = "memory"
 
 [http_service]
