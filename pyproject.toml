@@ -7,7 +7,7 @@ name = "pddiktiaw"
 version = "1.1.0"
 description = "Unofficial PDDIKTI API wrapper (FastAPI + httpx): Indonesian higher-education database — students, lecturers, institutions, study programmes"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.12"
 license = { text = "MIT" }
 authors = [{ name = "pandamoon21" }]
 keywords = ["pddikti", "dikti", "kemendiktisaintek", "indonesia", "education", "campus", "university", "mahasiswa", "dosen", "api", "wrapper", "fastapi", "httpx"]
