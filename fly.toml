@@ -1,4 +1,4 @@
-app = "pddiktiaw"
+app = "pddikti-api-wrapper"
 primary_region = "sin"
 
 [build]
@@ -18,10 +18,10 @@ primary_region = "sin"
 
 [[http_service.checks]]
   interval = "30s"
-  timeout = "8s"
+  timeout = "15s"
   grace_period = "15s"
   method = "GET"
-  path = "/api/v1/health"
+  path = "/"
 
 [[vm]]
   memory = "256mb"
