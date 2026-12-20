@@ -1,0 +1,1 @@
+from pddiktiaw import app
